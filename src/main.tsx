@@ -8,6 +8,7 @@ import DetailsPage from './pages/DetailsPage'
 import FlashCardsPage from './pages/FlashCardsPage'
 import FlashcardsWidget from './pages/FlashcardsWidget'
 import ConverterPage from './pages/ConverterPage'
+import BooleanLogicPage from './pages/BooleanLogicPage'
 
 createRoot(document.getElementById('root')!).render(
   <StrictMode>
@@ -17,6 +18,7 @@ createRoot(document.getElementById('root')!).render(
           <Route index element={<HomePage />} />
           <Route path="details/:widgetId" element={<DetailsPage />} />
           <Route path="flashcards" element={<FlashCardsPage />} />
+          <Route path="boolean-logic" element={<BooleanLogicPage />} />
           <Route path="converter" element={<ConverterPage />} />
           <Route path="*" element={<Navigate to="/" replace />} />
         </Route>

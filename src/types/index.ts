@@ -25,3 +25,6 @@ export interface WidgetConfig {
   theme?: 'light' | 'dark' | 'auto';
   shuffleCards?: boolean;
 }
+
+// Export all boolean types
+export * from './boolean';

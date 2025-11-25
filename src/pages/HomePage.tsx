@@ -78,6 +78,41 @@ export default function HomePage() {
             </CardFooter>
           </Card>
 
+          <Card className="transition-all hover:shadow-md border-primary/20">
+            <CardHeader>
+              <div className="flex items-center gap-3">
+                <div className="p-2 rounded-lg bg-primary/10">
+                  <Zap className="h-6 w-6" strokeWidth={1.5} />
+                </div>
+                <CardTitle>Boolean Logic Tutor</CardTitle>
+              </div>
+              <CardDescription>
+                Aprenda álgebra booleana com simplificador, teoremas e desafios
+              </CardDescription>
+            </CardHeader>
+            <CardContent className="pb-2">
+              <div className="flex flex-wrap gap-2">
+                <Badge variant="outline">Educação</Badge>
+                <Badge variant="outline">Lógica</Badge>
+                <Badge variant="outline">Gamificação</Badge>
+              </div>
+            </CardContent>
+            <CardFooter className="pt-2 flex gap-3 justify-between">
+              <Button asChild variant="default" size="sm">
+                <Link to="/boolean-logic" className="flex items-center gap-2">
+                  <Sparkles className="h-3.5 w-3.5" />
+                  Visualizar
+                </Link>
+              </Button>
+              <Button asChild variant="ghost" size="sm">
+                <Link to="/details/boolean-logic" className="flex items-center gap-2">
+                  <BookOpen className="h-3.5 w-3.5" />
+                  Documentação
+                </Link>
+              </Button>
+            </CardFooter>
+          </Card>
+
           <Card className="border-dashed opacity-75 hover:opacity-100 transition-opacity">
             <CardHeader>
               <div className="flex items-center gap-3">

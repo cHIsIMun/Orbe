@@ -1,0 +1,182 @@
+/* Boolean Logic Widget Animations and Styles */
+
+@keyframes pulse-subtle {
+  0%, 100% {
+    opacity: 1;
+  }
+  50% {
+    opacity: 0.8;
+  }
+}
+
+@keyframes slide-in {
+  from {
+    transform: translateX(-10px);
+    opacity: 0;
+  }
+  to {
+    transform: translateX(0);
+    opacity: 1;
+  }
+}
+
+@keyframes fade-in {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes bounce-subtle {
+  0%, 100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-5px);
+  }
+}
+
+/* Expression highlighting */
+.expression-highlight {
+  animation: pulse-subtle 1s ease-in-out;
+  background-color: hsl(var(--primary) / 0.1);
+  border-radius: 0.25rem;
+  padding: 0.125rem 0.25rem;
+  transition: all 0.3s ease;
+}
+
+.expression-highlight:hover {
+  background-color: hsl(var(--primary) / 0.2);
+}
+
+/* Step transitions */
+.step-enter {
+  animation: slide-in 0.3s ease-out;
+}
+
+/* Theorem card hover effects */
+.theorem-card {
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.theorem-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.1);
+}
+
+/* Challenge completion animation */
+@keyframes success-pulse {
+  0% {
+    transform: scale(1);
+    box-shadow: 0 0 0 0 rgba(34, 197, 94, 0.7);
+  }
+  50% {
+    transform: scale(1.05);
+    box-shadow: 0 0 0 10px rgba(34, 197, 94, 0);
+  }
+  100% {
+    transform: scale(1);
+    box-shadow: 0 0 0 0 rgba(34, 197, 94, 0);
+  }
+}
+
+.challenge-success {
+  animation: success-pulse 0.6s ease-out;
+}
+
+/* Code/Expression styling */
+code.boolean-expression {
+  font-family: 'Courier New', monospace;
+  font-size: 1.125rem;
+  font-weight: 500;
+  letter-spacing: 0.025em;
+}
+
+/* Progress bar animation */
+@keyframes progress-fill {
+  from {
+    transform: translateX(-100%);
+  }
+  to {
+    transform: translateX(0);
+  }
+}
+
+.progress-animated {
+  animation: progress-fill 0.5s ease-out;
+}
+
+/* Truth table styling */
+.truth-table {
+  font-variant-numeric: tabular-nums;
+}
+
+.truth-table tr:hover {
+  background-color: hsl(var(--muted) / 0.5);
+}
+
+/* Level badge glow */
+.level-badge-glow {
+  position: relative;
+}
+
+.level-badge-glow::after {
+  content: '';
+  position: absolute;
+  top: -2px;
+  left: -2px;
+  right: -2px;
+  bottom: -2px;
+  background: inherit;
+  border-radius: inherit;
+  filter: blur(8px);
+  opacity: 0;
+  z-index: -1;
+  transition: opacity 0.3s;
+}
+
+.level-badge-glow:hover::after {
+  opacity: 0.6;
+}
+
+/* Interactive hint reveal */
+@keyframes hint-reveal {
+  from {
+    max-height: 0;
+    opacity: 0;
+  }
+  to {
+    max-height: 200px;
+    opacity: 1;
+  }
+}
+
+.hint-reveal {
+  animation: hint-reveal 0.3s ease-out forwards;
+  overflow: hidden;
+}
+
+/* Smooth scroll behavior */
+.smooth-scroll {
+  scroll-behavior: smooth;
+}
+
+/* Responsive font scaling */
+@media (max-width: 640px) {
+  code.boolean-expression {
+    font-size: 0.875rem;
+  }
+}
+
+/* Dark mode adjustments */
+@media (prefers-color-scheme: dark) {
+  .expression-highlight {
+    background-color: hsl(var(--primary) / 0.2);
+  }
+  
+  .expression-highlight:hover {
+    background-color: hsl(var(--primary) / 0.3);
+  }
+}
